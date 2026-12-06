@@ -7,6 +7,7 @@ A step file is provided within the .zip file, and a link to the onshape document
 Cut volume is 520mm x 650mm x 150mm. CNC size is 700mm x 1000mm x 850mm*. 
 Utilizes ball screws, HGH linear rails, aluminum extrusions and aluminum plates for the main structure. Motors are 23HS45-4204D-E1000, a model of closed loop NEMA 23 Stepper motors, driven by DM542T(V4.0) stepper drivers. Power is supplied by the S-350-24 power supply. 
 
+Control software is planned to be LinuxCNC installed on an old laptop.  
 _*850mm at max Z extension, at minimum it is 680mm_
 ## Access to onshape file
 Link - https://cad.onshape.com/documents/8178628358175c30501daf13/w/5f3b60f47d84dafc7d7659df/e/12f1b183ffa3c7d23437c405?renderMode=0&uiState=6956cb32b7b30ead00dec7b2
